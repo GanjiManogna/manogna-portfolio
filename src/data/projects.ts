@@ -40,7 +40,7 @@ export const projects: Project[] = [
     evaluation: "The saved comparison chart documents one repository evaluation. It should be read in the context of that test rather than as an overall accuracy claim.",
     tags: ["Python", "PyTorch", "CNN", "LSTM", "MediaPipe", "FFmpeg"],
     repository: profile.github + "/Deepfake-Video-Detection-using-Hybrid-CNN-and-LSTM-model",
-    screenshot: visual("deepfake-interface", "Detector interface · repository screenshot", "Deepfake Detector interface explaining the model and offering video analysis"),
+    screenshot: visual("deepfake-interface", "Hybrid CNN+LSTM result - repository screenshot", "Actual hybrid CNN+LSTM detection result for a sample video, labeled FAKE with 93.6% confidence"),
     evidence: [visual("deepfake-model-comparison", "Saved model comparison · repository output", "Four panels comparing accuracy, precision, recall, and F1 for the repository’s three model variants")],
   },
   {
@@ -54,8 +54,8 @@ export const projects: Project[] = [
     details: "The React interface and WebRTC voice assistant share FastAPI appointment logic backed by SQLite, so both use the same availability and booking rules. Pipecat connects Gemini tool calls and ElevenLabs speech services. The voice flow confirms the phone number and final booking details before committing a visit. The backend blocks conflicting active bookings and scopes history and cancellation to the supplied phone number.",
     tags: ["React", "FastAPI", "Pipecat", "Gemini API", "ElevenLabs", "SQLite", "WebRTC"],
     repository: profile.github + "/VeyaCare",
-    screenshot: visual("veyacare-assistant", "Voice assistant · local project screenshot", "VeyaCare voice assistant screen with call controls and live transcript area"),
-    evidence: [visual("veyacare-availability", "Doctor availability · local project screenshot", "VeyaCare availability page showing doctors and selectable appointment times")],
+    screenshot: visual("veyacare-assistant", "Voice assistant call interface · VeyaCare app screenshot", "VeyaCare voice assistant during an active call, with audio meters and call controls; the transcript panel is collapsed"),
+    evidence: [visual("veyacare-availability", "Doctor availability and booking slots · VeyaCare app screenshot", "VeyaCare doctor availability page showing doctors and selectable appointment slots")],
   },
   {
     id: "winter-arc",
@@ -69,7 +69,12 @@ export const projects: Project[] = [
     repository: profile.github + "/Winter-Arc",
     demo: "https://winter-arc-three-gilt.vercel.app/",
     screenshot: visual("winter-arc-live", "Public landing page · captured from live deployment", "Winter Arc’s live landing page with a mountain illustration and sign-in entry point"),
-    evidence: [visual("winter-arc-connection", "Challenge and sleep feature preview · project screenshot", "Winter Arc feature cards introducing private challenges and sleep tracking")],
+    evidence: [
+      visual("winter-arc-dashboard-redacted", "Today dashboard · personal progress redacted · Winter Arc mobile app", "Original Winter Arc Today dashboard with personal date, progress and ritual details blurred for privacy"),
+      visual("winter-arc-challenge-redacted", "Challenge and sleep tracking · personal values redacted · Winter Arc mobile app", "Original Winter Arc challenge and sleep features with member progress and recorded sleep time blurred for privacy"),
+      visual("winter-arc-rituals", "Four daily moments · Winter Arc mobile app", "Winter Arc mobile page presenting the Rise, Build, Learn and Be Still daily moments"),
+      visual("winter-arc-connection", "Challenge and sleep feature preview · project screenshot", "Winter Arc feature cards introducing private challenges and sleep tracking"),
+    ],
   },
   {
     id: "sustainability",
@@ -83,6 +88,7 @@ export const projects: Project[] = [
     tags: ["React", "Node.js", "Python", "Django"],
     repository: profile.github + "/sustainability-e-commerece-webiste-with-AI-integration",
     screenshot: visual("ecorevive-storefront", "EcoRevive storefront · repository screenshot", "EcoRevive landing page with product browsing and redesign entry points"),
+    evidence: [visual("ecorevive-products", "All Products browsing · EcoRevive repository README screenshot", "EcoRevive All Products page showing a responsive product grid, item condition, prices and cart actions")],
   },
   {
     id: "aircraft",
@@ -95,7 +101,10 @@ export const projects: Project[] = [
     evaluation: "In the saved Coimbatore–Bengaluru example, the original path had one violation and the rerouted path had zero non-airport violations under that run’s zone configuration. This is one example run.",
     tags: ["Isolation Forest", "LSTM", "Kinematic Fallback", "Geofencing", "Dynamic Risk Assessment", "A* Pathfinding"],
     screenshot: visual("aircraft-route-comparison", "Original vs. rerouted path · local run", "Saved A* route comparison showing the original and alternative paths for the Coimbatore–Bengaluru example"),
-    evidence: [visual("aircraft-risk-scores", "Risk scores · separate local run", "Saved aircraft output plotting risk over time and the distribution of risk levels")],
+    evidence: [
+      visual("aircraft-no-fly-zones", "No-fly zone analysis - Coimbatore-Bengaluru run", "Actual flight path, detected no-fly zone violations and A* safe path from the Coimbatore-Bengaluru project run"),
+      visual("aircraft-risk-scores", "Risk scores - separate local run", "Saved aircraft output plotting risk over time and the distribution of risk levels"),
+    ],
   },
   {
     id: "house-prices",
@@ -123,7 +132,7 @@ export const projects: Project[] = [
     screenshot: visual("voice-assistant-output", "Voice assistant console transcript · repository screenshot", "Console output showing recognized commands, assistant replies, and command handling"),
     thumbnail: {
       src: "/project-evidence/voice-assistant-excerpt.webp",
-      alt: "Excerpt from the original Voice Assistant console output showing the time and conversational replies",
+      alt: "Cropped excerpt from the original Voice Assistant console showing a spoken joke request and the recorded reply",
     },
   },
   {
