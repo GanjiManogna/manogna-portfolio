@@ -34,6 +34,6 @@ export const education = [
 export const school = { cgpa: "10/10" } as const;
 
 export const resume = {
-  href: "/resume.pdf",
+  href: "/Manogna_Ganji_Resume.pdf",
   filename: "Manogna_Ganji_Resume.pdf",
 } as const;
