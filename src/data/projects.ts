@@ -37,11 +37,11 @@ export const projects: Project[] = [
     summary: "Identifying manipulated video with spatial, temporal and physiological features.",
     highlights: ["Video preprocessing with FFmpeg", "ResNeXt CNN for spatial features", "Bidirectional LSTM across frames", "Blink and pulse signal analysis"],
     details: "The detector preprocesses video with FFmpeg and crops faces for analysis. A ResNeXt CNN extracts spatial features and a bidirectional LSTM tracks how they change across frames. Blink patterns and estimated pulse add physiological cues, while optical flow captures motion. Combining these signals lets the pipeline compare evidence across a clip instead of relying on isolated frames.",
-    evaluation: "The saved comparison chart documents one repository evaluation. It should be read in the context of that test rather than as an overall accuracy claim.",
+    evaluation: "Final college project report — reported academic results (not a new evaluation): CNN-only 50% accuracy, LSTM-only 62.5%, and hybrid CNN–LSTM 87.5%. The reported balanced dataset subset contains 200 videos (100 real and 100 fake), with an 80/20 training/validation split. A separate college presentation reports 87.89% validation accuracy; that figure is not combined with the report comparison.",
     tags: ["Python", "PyTorch", "CNN", "LSTM", "MediaPipe", "FFmpeg"],
     repository: profile.github + "/Deepfake-Video-Detection-using-Hybrid-CNN-and-LSTM-model",
     screenshot: visual("deepfake-interface", "Hybrid CNN+LSTM result - repository screenshot", "Actual hybrid CNN+LSTM detection result for a sample video, labeled FAKE with 93.6% confidence"),
-    evidence: [visual("deepfake-model-comparison", "Saved model comparison · repository output", "Four panels comparing accuracy, precision, recall, and F1 for the repository’s three model variants")],
+    evidence: [visual("deepfake-model-comparison", "Accuracy comparison · final academic project report", "Reported academic accuracy comparison: CNN-only 50%, LSTM-only 62.5%, and hybrid CNN–LSTM 87.5%. Final college project report; not a newly executed evaluation. Dataset subset: 200 balanced videos; training/validation split: 80/20.")],
   },
   {
     id: "veyacare",
