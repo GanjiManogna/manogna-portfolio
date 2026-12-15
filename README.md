@@ -1,6 +1,6 @@
 # Ganji Manogna — Portfolio
 
-A responsive personal portfolio built with Next.js App Router, React, TypeScript, and CSS. It includes project case studies, technical skills, education, credentials, Resume links, and light/dark themes.
+A responsive personal portfolio built with Next.js App Router, React, TypeScript, Tailwind CSS, and CSS. It includes project case studies, technical skills, education, credentials, Resume links, and light/dark themes.
 
 ## Run locally
 
